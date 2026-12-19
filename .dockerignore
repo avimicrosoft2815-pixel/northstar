@@ -1,0 +1,13 @@
+.git
+node_modules
+**/node_modules
+apps/web/dist
+dist
+coverage
+.env
+.env.*
+!.env.example
+release-manifest.json
+northstar-source-v*.zip
+*.log
+.DS_Store

@@ -13,6 +13,7 @@ COPY . .
 RUN npm run build
 
 FROM nginx:1.27-alpine
-COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+ENV PORT=80
+COPY docker/nginx.conf.template /etc/nginx/templates/default.conf.template
 COPY --from=build /repo/apps/web/dist /usr/share/nginx/html
-EXPOSE 8080
+EXPOSE 80
