@@ -1,0 +1,17 @@
+{
+  "name": "@northstar/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Northstar Workbench desktop shell (Electron). UNSIGNED test builds until signing exists — see docs/DESKTOP_DISTRIBUTION.md",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "package:win": "npm run build && electron-builder --win nsis portable",
+    "package:source": "echo \"Use root npm run package:source\""
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.7.2"
+  }
+}

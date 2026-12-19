@@ -1,0 +1,27 @@
+# electron-builder config — one packager. Signing requires protected CI secrets;
+# without a certificate the build is an UNSIGNED test artifact (label it as such).
+appId: com.northstar.workbench
+productName: Northstar Workbench
+copyright: Copyright (c) 2026 Northstar Workbench contributors
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**
+  # Web renderer is copied here by the release job before packaging (see README).
+  - web/**
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+    - target: portable
+      arch: [x64]
+  # per-user NSIS installer by default (oneClick: false)
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: false
+  createDesktopShortcut: true
+# macOS (.dmg/.zip) and Linux (AppImage/.tar.gz) targets are intentionally NOT enabled
+# until platform runners + signing/notarization are configured and smoke-tested.
+publish: null

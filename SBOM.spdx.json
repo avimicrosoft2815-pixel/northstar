@@ -1,0 +1,2285 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "northstar-workbench",
+  "documentNamespace": "https://northstar.example/sbom/993ba600a9b7",
+  "creationInfo": {
+    "created": "2026-12-19T13:26:40Z",
+    "creators": [
+      "Tool: northstar/scripts/generate-sbom.mjs"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-0",
+      "name": "@northstar/web",
+      "versionInfo": "0.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "checksums": []
+    },
+    {
+      "SPDXID": "SPDXRef-Package-1",
+      "name": "@babel/code-frame",
+      "versionInfo": "7.29.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.20.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-ftjFDL2cqMzvvK/x59SijatQjZM4E3T3b"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-2",
+      "name": "@babel/compat-data",
+      "versionInfo": "7.29.17",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.29.17.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTU"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-3",
+      "name": "@babel/core",
+      "versionInfo": "7.29.21",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/core/-/core-7.29.21.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-WD4kaNmOSQGaxkOK22xRSuTBuiMmzUkyi"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-4",
+      "name": "@babel/generator",
+      "versionInfo": "7.29.21",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/generator/-/generator-7.29.21.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-XTvECOgxeSxxAn7QIbxC9yVz/FfQ1V3OT"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-5",
+      "name": "@babel/helper-compilation-targets",
+      "versionInfo": "7.29.17",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.29.17.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-6uFqkZstBw0lSRaEr/7HNuqURHubX4Bvn"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-6",
+      "name": "@babel/helper-globals",
+      "versionInfo": "7.29.17",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.29.17.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-SeQUwFlH8hH1vjUmBFeqwxt6Nsjp01MKE"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-7",
+      "name": "@babel/helper-module-imports",
+      "versionInfo": "7.29.17",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.29.17.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-bLxkfvUEHeWShbadKTm7EfDCkosXZh6Pj"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-8",
+      "name": "@babel/helper-module-transforms",
+      "versionInfo": "7.29.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.20.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-rKaxCI9DAri2gcz+ha+Ck14stgOhrMtJ6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-9",
+      "name": "@babel/helper-plugin-utils",
+      "versionInfo": "7.29.17",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.17.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-pdztM6tDPJu52CYy07frAD1XpDAvndtxP"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-10",
+      "name": "@babel/helper-string-parser",
+      "versionInfo": "7.29.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.20.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-sPRQqeKNPZPktD7DhGmytVyH0Ay2SSAMw"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-11",
+      "name": "@babel/helper-validator-identifier",
+      "versionInfo": "7.29.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpV"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-12",
+      "name": "@babel/helper-validator-option",
+      "versionInfo": "7.29.17",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.17.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-Pr+bjfbd4TYVax16KyHVyElTnid5nbWQW"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-13",
+      "name": "@babel/helpers",
+      "versionInfo": "7.29.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.20.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-4XQ2h72x+yjcaUL1YSrHhd/OOzR5AKC6e"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-14",
+      "name": "@babel/parser",
+      "versionInfo": "7.29.21",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/parser/-/parser-7.29.21.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWi"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-15",
+      "name": "@babel/plugin-transform-react-jsx-self",
+      "versionInfo": "7.29.7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/plugin-transform-react-jsx-self/-/plugin-transform-react-jsx-self-7.29.7.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-TL0hMc9xzy86VD31nUiwzd5otRAcyEPcs"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-16",
+      "name": "@babel/plugin-transform-react-jsx-source",
+      "versionInfo": "7.29.7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/plugin-transform-react-jsx-source/-/plugin-transform-react-jsx-source-7.29.7.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-06IyK09H3wi4cGbhDBwp5gUGo0IKtnYa8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-17",
+      "name": "@babel/template",
+      "versionInfo": "7.29.17",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/template/-/template-7.29.17.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-D4nOLKOzIBwn7/Z78h3UPEwzFObmPVTuk"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-18",
+      "name": "@babel/traverse",
+      "versionInfo": "7.29.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.20.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-yJWBUn9KwtMmRXwyAd0fSntKcxke1Mre5"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-19",
+      "name": "@babel/types",
+      "versionInfo": "7.29.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@babel/types/-/types-7.29.20.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8K"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-20",
+      "name": "@esbuild/aix-ppc64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/aix-ppc64/-/aix-ppc64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-1SDgH6ZSPTlggy1yI6+Dbkiz8xzpHJEVA"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-21",
+      "name": "@esbuild/android-arm",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/android-arm/-/android-arm-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-vCPvzSjpPHEi1siZdlvAlsPxXl7WbOVUB"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-22",
+      "name": "@esbuild/android-arm64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/android-arm64/-/android-arm64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-c0uX9VAUBQ7dTDCjq+wdyGLowMdtR/GoC"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-23",
+      "name": "@esbuild/android-x64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/android-x64/-/android-x64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-D7aPRUUNHRBwHxzxRvp856rjUHRFW1SdQ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-24",
+      "name": "@esbuild/darwin-arm64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-DwqXqZyuk5AiWWf3UfLiRDJ5EDd49zg6O"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-25",
+      "name": "@esbuild/darwin-x64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/darwin-x64/-/darwin-x64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-se/JjF8NlmKVG4kNIuyWMV/22ZaerB+qa"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-26",
+      "name": "@esbuild/freebsd-arm64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/freebsd-arm64/-/freebsd-arm64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-5JcRxxRDUJLX8JXp/wcBCy3pENnCgBR9b"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-27",
+      "name": "@esbuild/freebsd-x64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/freebsd-x64/-/freebsd-x64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-J95kNBj1zkbMXtHVH29bBriQygMXqoVQO"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-28",
+      "name": "@esbuild/linux-arm",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-arm/-/linux-arm-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-bPb5AHZtbeNGjCKVZ9UGqGwo8EUu4cLq6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-29",
+      "name": "@esbuild/linux-arm64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-arm64/-/linux-arm64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-ibKvmyYzKsBeX8d8I7MH/TMfWDXBF3db4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-30",
+      "name": "@esbuild/linux-ia32",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-ia32/-/linux-ia32-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-YvjXDqLRqPDl2dvRODYmmhz4rPeVKYvpp"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-31",
+      "name": "@esbuild/linux-loong64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-loong64/-/linux-loong64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-uHf1BmMG8qEvzdrzAqg2SIG/02+4/DHB6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-32",
+      "name": "@esbuild/linux-mips64el",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-mips64el/-/linux-mips64el-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-IajOmO+KJK23bj52dFSNCMsz1QP1DqM6c"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-33",
+      "name": "@esbuild/linux-ppc64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-ppc64/-/linux-ppc64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-1hHV/Z4OEfMwpLO8rp7CvlhBDnjsC3Ctt"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-34",
+      "name": "@esbuild/linux-riscv64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-riscv64/-/linux-riscv64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-2HdXDMd9GMgTGrPWnJzP2ALSokE/0O5Hh"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-35",
+      "name": "@esbuild/linux-s390x",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-s390x/-/linux-s390x-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-zus5sxzqBJD3eXxwvjN1yQkRepANgxE9l"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-36",
+      "name": "@esbuild/linux-x64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-1rYdTpyv03iycF1+BhzrzQJCdOuAOtaqH"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-37",
+      "name": "@esbuild/netbsd-x64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/netbsd-x64/-/netbsd-x64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-Woi2MXzXjMULccIwMnLciyZH4nCIMpWQA"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-38",
+      "name": "@esbuild/openbsd-x64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/openbsd-x64/-/openbsd-x64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-HLNNw99xsvx12lFBUwoT8EVCsSvRNDVxN"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-39",
+      "name": "@esbuild/sunos-x64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/sunos-x64/-/sunos-x64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-6+gjmFpfy0BHU5Tpptkuh8+uw3mnrvgs+"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-40",
+      "name": "@esbuild/win32-arm64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-Z0gOTd75VvXqyq7nsl93zwahcTROgqvuA"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-41",
+      "name": "@esbuild/win32-ia32",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/win32-ia32/-/win32-ia32-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-SWXFF1CL2RVNMaVs+BBClwtfZSvDgtL//"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-42",
+      "name": "@esbuild/win32-x64",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-tQd/1efJuzPC6rCFwEvLtci/xNFcTZknm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-43",
+      "name": "@jridgewell/gen-mapping",
+      "versionInfo": "0.3.13",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDc"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-44",
+      "name": "@jridgewell/remapping",
+      "versionInfo": "2.3.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-LI9u/+laYG4Ds1TDKSJW2YPrIlcVYOwi2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-45",
+      "name": "@jridgewell/resolve-uri",
+      "versionInfo": "3.1.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-lhTtjtoEArWBjismtfS761S9Hlyn+nIZq"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-46",
+      "name": "@jridgewell/sourcemap-codec",
+      "versionInfo": "1.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-47",
+      "name": "@jridgewell/trace-mapping",
+      "versionInfo": "0.3.31",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2d"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-48",
+      "name": "@rolldown/pluginutils",
+      "versionInfo": "1.0.0-beta.27",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.0-beta.27.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-+d0F4MKMCbeVUJwG96uQ4SgAznZNSq93I"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-49",
+      "name": "@rollup/rollup-android-arm-eabi",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-fjrqCsxCK3mDnavo+hryrEbNpQFq2OzxP"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-50",
+      "name": "@rollup/rollup-android-arm64",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-android-arm64/-/rollup-android-arm64-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-iKhyIycmVFTY0brmT7Ht/LzO4yUQQdKow"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-51",
+      "name": "@rollup/rollup-android-x64",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-android-x64/-/rollup-android-x64-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-73+KsBIRg5Q7C8G88LV4kyj5ZNKBa7iUi"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-52",
+      "name": "@rollup/rollup-darwin-arm64",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-FHyAoBKingANmbD/b0Wjq9MxK4oy3x2j/"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-53",
+      "name": "@rollup/rollup-darwin-x64",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-darwin-x64/-/rollup-darwin-x64-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-wliuy7lnWh/x108qibnsa/5uRLKSFUhgl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-54",
+      "name": "@rollup/rollup-freebsd-arm64",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-freebsd-arm64/-/rollup-freebsd-arm64-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-/xJZcBAzP+H60LJ4OjZDvsGUoPsDvGgLs"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-55",
+      "name": "@rollup/rollup-freebsd-x64",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-freebsd-x64/-/rollup-freebsd-x64-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-NteDe2ZJQTNr9zGYnHn/RleLshjjlMp0/"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-56",
+      "name": "@rollup/rollup-linux-arm-gnueabihf",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf/-/rollup-linux-arm-gnueabihf-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-b3Ac6ceH7MONNLygO0hFACEfm+t4hfquu"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-57",
+      "name": "@rollup/rollup-linux-arm-musleabihf",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf/-/rollup-linux-arm-musleabihf-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-ehe7bdOI3lF+t0A1MBfKmfJeB1MsA/+iu"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-58",
+      "name": "@rollup/rollup-linux-arm64-gnu",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-gnu/-/rollup-linux-arm64-gnu-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-6Iwen4xKerrzWHUwwyxIERx8YiPce3KXD"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-59",
+      "name": "@rollup/rollup-linux-arm64-musl",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-musl/-/rollup-linux-arm64-musl-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-NA+pAfbiFwYlME7qE/BHKWht7/y3wCxpk"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-60",
+      "name": "@rollup/rollup-linux-loong64-gnu",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-gnu/-/rollup-linux-loong64-gnu-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-uJxkfNn9TprNzxdvn1E/0oaYzpAkeu9Ef"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-61",
+      "name": "@rollup/rollup-linux-loong64-musl",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-musl/-/rollup-linux-loong64-musl-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-Tzs+MKtKCwKcHLw1Sd3iRJxK3Lb2dqjbk"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-62",
+      "name": "@rollup/rollup-linux-ppc64-gnu",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu/-/rollup-linux-ppc64-gnu-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-b8RrQWKF917qd6tiViqEiIJcEEKHKEoHh"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-63",
+      "name": "@rollup/rollup-linux-ppc64-musl",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-musl/-/rollup-linux-ppc64-musl-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-VVndaQZhb1ZSOuh/GeHqyRVJJ+ThYkLfY"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-64",
+      "name": "@rollup/rollup-linux-riscv64-gnu",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu/-/rollup-linux-riscv64-gnu-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-LehnrnI6x2L3afZPZltECU5TBDLR8SDqJ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-65",
+      "name": "@rollup/rollup-linux-riscv64-musl",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-musl/-/rollup-linux-riscv64-musl-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-20fj2AMKQkY20lD4aS12UndiHHAoruJLR"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-66",
+      "name": "@rollup/rollup-linux-s390x-gnu",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-HyuWTKxamkXkIsl3tubGd+lrxr3popiJ3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-67",
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-fY3Xg/5OXMbBVGsVkXfHE5qrVeKOFX02+"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-68",
+      "name": "@rollup/rollup-linux-x64-musl",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-XnU6zgMUGg/Wz17ByU7nvBv2ZZ+ckf4db"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-69",
+      "name": "@rollup/rollup-openbsd-x64",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-openbsd-x64/-/rollup-openbsd-x64-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-zXNu7ZFZpjvGblDH2urAm9Ued6wgY7lUL"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-70",
+      "name": "@rollup/rollup-openharmony-arm64",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-openharmony-arm64/-/rollup-openharmony-arm64-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-qOCv9tnXy1SMLkojF1h4hLTZB02CorS3m"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-71",
+      "name": "@rollup/rollup-win32-arm64-msvc",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-win32-arm64-msvc/-/rollup-win32-arm64-msvc-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-VDXSfAHbFtFCVAUSxktlj5fjQEjoEfyp4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-72",
+      "name": "@rollup/rollup-win32-ia32-msvc",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-win32-ia32-msvc/-/rollup-win32-ia32-msvc-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-auU34+gvKT+xKM3Z82q3wpBgQwVsD+XGK"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-73",
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-1/uH2o6WnCEvlNDy58H1bxR6MCFECfBxK"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-74",
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-YYcodNoko0rmfbnCZIy5m9TXIHNy1c5Ax"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-75",
+      "name": "@types/babel__core",
+      "versionInfo": "7.20.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpb"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-76",
+      "name": "@types/babel__generator",
+      "versionInfo": "7.27.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/babel__generator/-/babel__generator-7.27.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-KQmpJ5FrfariHVkTg8oN3AGmEaJLXXLLH"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-77",
+      "name": "@types/babel__template",
+      "versionInfo": "7.4.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.4.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-h/NUaSyG5EyxBIp8YRxo4RMe2/qQgvyow"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-78",
+      "name": "@types/babel__traverse",
+      "versionInfo": "7.28.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/babel__traverse/-/babel__traverse-7.28.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-8PvcXf70gTDZBgt9ptxJ8elBeBjcLOAcO"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-79",
+      "name": "@types/estree",
+      "versionInfo": "1.0.11",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/estree/-/estree-1.0.11.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaR"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-80",
+      "name": "@types/node",
+      "versionInfo": "22.20.8",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/node/-/node-22.20.8.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-HIbu2jGjtyPQptTmB/D/rtGXwdz5ZRxQ9"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-81",
+      "name": "@types/prop-types",
+      "versionInfo": "15.7.15",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-F6bEyamV9jKGAFBEmlQnesRPGOQqS2+Uw"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-82",
+      "name": "@types/react",
+      "versionInfo": "18.3.33",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/react/-/react-18.3.33.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-+Ytb0uX6HEePdv//VP1wwFa2HmJQRJ3av"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-83",
+      "name": "@types/react-dom",
+      "versionInfo": "18.3.7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.7.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-MEe3UeoENYVFXzoXEWsvcpg6ZvlrFNlOQ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-84",
+      "name": "@vitejs/plugin-react",
+      "versionInfo": "4.7.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-4.7.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-gUu9hwfWvvEDBBmgtAowQCojwZmJ5mcLn"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-85",
+      "name": "@vitest/expect",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@vitest/expect/-/expect-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-UJCIkTBenHeKT1TTlKMJWy1laZewsRIzY"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-86",
+      "name": "@vitest/mocker",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@vitest/mocker/-/mocker-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-tVL6uJgoUdi6icpxmdrn5YNo3g3Dxv+IH"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-87",
+      "name": "@vitest/pretty-format",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-KhRIdGV2U9HOUzxfiHmY8IFHTdqtOhIzC"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-88",
+      "name": "@vitest/runner",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@vitest/runner/-/runner-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-ZXSSqTFIrzduD63btIfEyOmNcBmQvgOVs"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-89",
+      "name": "@vitest/snapshot",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@vitest/snapshot/-/snapshot-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-oBO82rEjsxLNJincVhLhaxxZdEtV0EFHM"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-90",
+      "name": "@vitest/spy",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@vitest/spy/-/spy-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-E1B35FwzXXTs9FHNK6bDszs7mtydNi5MI"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-91",
+      "name": "@vitest/utils",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/@vitest/utils/-/utils-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-v0psaMSkNJ3A2NMrUEHFRzJtDPFn+/VWZ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-92",
+      "name": "assertion-error",
+      "versionInfo": "2.0.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/assertion-error/-/assertion-error-2.0.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-Izi8RQcffqCeNVgFigKli1ssklIbpHnCY"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-93",
+      "name": "baseline-browser-mapping",
+      "versionInfo": "2.11.45",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.11.45.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-jGxu1T0sEMbUclTZUWjvzFS07g157xXDJ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-94",
+      "name": "browserslist",
+      "versionInfo": "4.29.6",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/browserslist/-/browserslist-4.29.6.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8T"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-95",
+      "name": "cac",
+      "versionInfo": "6.7.14",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/cac/-/cac-6.7.14.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wc"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-96",
+      "name": "caniuse-lite",
+      "versionInfo": "1.0.30001835",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001835.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "CC-BY-4.0",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3O"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-97",
+      "name": "chai",
+      "versionInfo": "5.3.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/chai/-/chai-5.3.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-4zNhdJD/iOjSH0A05ea+Ke6MU5mmpQcbQ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-98",
+      "name": "check-error",
+      "versionInfo": "2.1.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/check-error/-/check-error-2.1.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-PAJdDJusoxnwm1VwW07VWwUN1sl7smmC3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-99",
+      "name": "convert-source-map",
+      "versionInfo": "2.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TF"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-100",
+      "name": "csstype",
+      "versionInfo": "3.2.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKs"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-101",
+      "name": "debug",
+      "versionInfo": "4.4.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-102",
+      "name": "deep-eql",
+      "versionInfo": "5.0.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/deep-eql/-/deep-eql-5.0.2.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-h5k/5U50IJJFpzfL6nO9jaaumfjO/f2Nj"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-103",
+      "name": "electron-to-chromium",
+      "versionInfo": "1.5.513",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.513.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-JVZ/CPo464h3W7kSoNzxEa4ddkBcHN+7g"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-104",
+      "name": "es-module-lexer",
+      "versionInfo": "1.7.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-1.7.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-jEQoCwk8hyb2AZziIOLhDqpm5+2ww5uIE"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-105",
+      "name": "esbuild",
+      "versionInfo": "0.21.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/esbuild/-/esbuild-0.21.5.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-mg3OPMV4hXywwpoDxu3Qda5xCKQi+vCTZ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-106",
+      "name": "escalade",
+      "versionInfo": "3.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-107",
+      "name": "estree-walker",
+      "versionInfo": "3.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-7RUKfXgSMMkzt6ZuXmqapOurLGPPfgj6l"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-108",
+      "name": "expect-type",
+      "versionInfo": "1.4.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/expect-type/-/expect-type-1.4.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-KfYbmpRm0VbLjEvVa9yGwCi9GI34xvi7A"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-109",
+      "name": "fsevents",
+      "versionInfo": "2.3.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmM"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-110",
+      "name": "gensync",
+      "versionInfo": "1.0.0-beta.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-3hN7NaskYvMDLQY55gnW3NQ+mesEAepTq"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-111",
+      "name": "js-tokens",
+      "versionInfo": "4.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-112",
+      "name": "jsesc",
+      "versionInfo": "3.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-/sM3dO2FOzXjKQhJuo0Q173wf2KOo8t4I"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-113",
+      "name": "json5",
+      "versionInfo": "2.2.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/json5/-/json5-2.2.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++Kp"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-114",
+      "name": "loose-envify",
+      "versionInfo": "1.4.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-lyuxPGr/Wfhrlem2CL/UcnUc1zcqKAImB"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-115",
+      "name": "loupe",
+      "versionInfo": "3.2.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/loupe/-/loupe-3.2.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-CdzqowRJCeLU72bHvWqwRBBlLcMEtIvGr"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-116",
+      "name": "lru-cache",
+      "versionInfo": "5.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-117",
+      "name": "magic-string",
+      "versionInfo": "0.30.21",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-vd2F4YUyEXKGcLHoq+TEyCjxueSeHnFxy"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-118",
+      "name": "ms",
+      "versionInfo": "2.1.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHya"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-119",
+      "name": "nanoid",
+      "versionInfo": "3.3.20",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-uKdg2G3GNCKQn9byYOpxbGqrT2fGO5KRt"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-120",
+      "name": "node-releases",
+      "versionInfo": "2.0.70",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/node-releases/-/node-releases-2.0.70.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-y/7KPRPlbPTIQqq+nXYiP3FPcnKP/9jGr"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-121",
+      "name": "pathe",
+      "versionInfo": "1.1.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/pathe/-/pathe-1.1.2.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-whLdWMYL2TwI08hn8/ZqAbrVemu0LNaNN"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-122",
+      "name": "pathval",
+      "versionInfo": "2.0.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/pathval/-/pathval-2.0.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-//nshmD55c46FuFw26xV/xFAaB5HF9Xda"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-123",
+      "name": "picocolors",
+      "versionInfo": "1.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkE"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-124",
+      "name": "postcss",
+      "versionInfo": "8.5.35",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/postcss/-/postcss-8.5.35.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-BcO2AITrmcLMT9E6ePMePF2b8zIO3bDQr"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-125",
+      "name": "react",
+      "versionInfo": "18.3.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-126",
+      "name": "react-dom",
+      "versionInfo": "18.3.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/yl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-127",
+      "name": "react-refresh",
+      "versionInfo": "0.17.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/react-refresh/-/react-refresh-0.17.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-z6F7K9bV85EfseRCp2bzrpyQ0Gkw1uLoC"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-128",
+      "name": "rollup",
+      "versionInfo": "4.71.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/rollup/-/rollup-4.71.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-5Wu/klxqKQmw8Nm0fihfD8bLQjvHMxaqp"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-129",
+      "name": "scheduler",
+      "versionInfo": "0.23.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/scheduler/-/scheduler-0.23.2.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-UOShsPwz7NrMUqhR6t0hWjFduvOzbtv7t"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-130",
+      "name": "semver",
+      "versionInfo": "6.3.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-GYrCADwpu6yV5OAvchkQ27Z5wwMxWAEMg"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-131",
+      "name": "siginfo",
+      "versionInfo": "2.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/siginfo/-/siginfo-2.0.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-ybx0WO1/8bSBLEWXZvEd7gMW3Sn3JFlW3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-132",
+      "name": "source-map-js",
+      "versionInfo": "1.3.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjO"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-133",
+      "name": "stackback",
+      "versionInfo": "0.0.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/stackback/-/stackback-0.0.2.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-1XMJE5fQo1jGH6Y/7ebnwPOBEkIEnT4QF"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-134",
+      "name": "std-env",
+      "versionInfo": "3.10.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/std-env/-/std-env-3.10.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-5GS12FdOZNliM5mAOxFRg7Ir0pWz8MdpY"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-135",
+      "name": "tinybench",
+      "versionInfo": "2.9.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/tinybench/-/tinybench-2.9.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-0+DUvqWMValLmha6lr4kD8iAMK1HzV0/a"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-136",
+      "name": "tinyexec",
+      "versionInfo": "0.3.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/tinyexec/-/tinyexec-0.3.2.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-KQQR9yN7R5+OSwaK0XQoj22pwHoTlgYqm"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-137",
+      "name": "tinypool",
+      "versionInfo": "1.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/tinypool/-/tinypool-1.1.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03O"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-138",
+      "name": "tinyrainbow",
+      "versionInfo": "1.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-1.2.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-weEDEq7Z5eTHPDh4xjX789+fHfF+P8boi"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-139",
+      "name": "tinyspy",
+      "versionInfo": "3.0.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/tinyspy/-/tinyspy-3.0.2.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-n1cw8k1k0x4pgA2+9XrOkFydTerNcJ1zW"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-140",
+      "name": "typescript",
+      "versionInfo": "5.9.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/typescript/-/typescript-5.9.3.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvB"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-141",
+      "name": "undici-types",
+      "versionInfo": "6.21.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-iwDZqg0QAGrg9Rav5H4n0M64c3mkR59cJ"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-142",
+      "name": "update-browserslist-db",
+      "versionInfo": "1.4.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.4.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDc"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-143",
+      "name": "vite",
+      "versionInfo": "5.4.21",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/vite/-/vite-5.4.21.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-o5a9xKjbtuhY6Bi5S3+HvbRERmouabWby"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-144",
+      "name": "vite-node",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/vite-node/-/vite-node-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-AM9aQ/IPrW/6ENLQg3AGY4K1N2TGZdR5e"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-145",
+      "name": "vitest",
+      "versionInfo": "2.1.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/vitest/-/vitest-2.1.9.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-MSmPM9REYqDGBI8439mA4mWhV5sKmDlBK"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-146",
+      "name": "why-is-node-running",
+      "versionInfo": "2.3.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-2.3.0.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-hUrmaWBdVDcxvYqnyh09zunKzROWjbZTi"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-147",
+      "name": "yallist",
+      "versionInfo": "3.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "ISC",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-a4UGQaWPH59mOXUYnAG2ewncQS4i4F43T"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-148",
+      "name": "zod",
+      "versionInfo": "3.25.76",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "https://registry.npmjs.org/zod/-/zod-3.25.76.tgz",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCf"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-149",
+      "name": "@northstar/contracts",
+      "versionInfo": "0.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "checksums": []
+    },
+    {
+      "SPDXID": "SPDXRef-Package-150",
+      "name": "@northstar/evidence-core",
+      "versionInfo": "0.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "checksums": []
+    },
+    {
+      "SPDXID": "SPDXRef-Package-151",
+      "name": "@northstar/policy-engine",
+      "versionInfo": "0.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "checksums": []
+    },
+    {
+      "SPDXID": "SPDXRef-Package-152",
+      "name": "@northstar/test-fixtures",
+      "versionInfo": "0.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "checksums": []
+    }
+  ]
+}
