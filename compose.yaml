@@ -1,0 +1,20 @@
+# Local development only. The demo slice needs none of this (it runs fully in-browser);
+# Postgres arrives with the Phase C hosted API. Never use these credentials outside localhost.
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: northstar_dev
+      POSTGRES_PASSWORD: dev-only-change-me
+      POSTGRES_DB: northstar
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U northstar_dev -d northstar"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    volumes:
+      - northstar-pg:/var/lib/postgresql/data
+volumes:
+  northstar-pg:

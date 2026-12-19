@@ -1,0 +1,238 @@
+openapi: 3.1.0
+info:
+  title: Northstar Workbench API
+  version: 1.0.0
+  description: >
+    Control-plane contract for evidence-to-change assurance. All inputs validated
+    (packages/contracts). Tenant is derived from the auth context, never the body.
+servers:
+  - url: https://api.example.com
+security:
+  - oauth2: [openid, profile, workspace:read, workspace:write]
+paths:
+  /v1/workspaces:
+    post:
+      summary: Create workspace
+      operationId: createWorkspace
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/WorkspaceCreate' }
+      responses:
+        '201': { description: Created, content: { application/json: { schema: { $ref: '#/components/schemas/Workspace' } } } }
+        '422': { $ref: '#/components/responses/Problem' }
+  /v1/workspaces/{workspaceId}:
+    get:
+      summary: Get workspace
+      operationId: getWorkspace
+      parameters: [{ $ref: '#/components/parameters/WorkspaceId' }]
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Workspace' } } } }
+        '404': { $ref: '#/components/responses/Problem' }
+  /v1/sources/{sourceId}/sync-jobs:
+    post:
+      summary: Start a source sync job (durable queue, returns job id immediately)
+      operationId: createSyncJob
+      parameters:
+        - { name: sourceId, in: path, required: true, schema: { type: string } }
+        - $ref: '#/components/parameters/IdempotencyKey'
+      responses:
+        '202': { description: Accepted, content: { application/json: { schema: { $ref: '#/components/schemas/Job' } } } }
+        '422': { $ref: '#/components/responses/Problem' }
+  /v1/sources/{sourceId}/status:
+    get:
+      summary: Source status incl. permission freshness (never returns tokens/content)
+      operationId: getSourceStatus
+      parameters: [{ name: sourceId, in: path, required: true, schema: { type: string } }]
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/SourceStatus' } } } }
+  /v1/questions:
+    post:
+      summary: Ask an authorized, cited question (abstains when evidence is unusable)
+      operationId: createQuestion
+      requestBody:
+        required: true
+        content: { application/json: { schema: { $ref: '#/components/schemas/QuestionCreate' } } }
+      responses:
+        '201': { description: Created, content: { application/json: { schema: { $ref: '#/components/schemas/Answer' } } } }
+  /v1/plans:
+    post:
+      summary: Create a versioned work plan from a question
+      operationId: createPlan
+      responses:
+        '201': { description: Created, content: { application/json: { schema: { $ref: '#/components/schemas/Plan' } } } }
+  /v1/plans/{planId}/approval-requests:
+    post:
+      summary: Request approval bound to exact plan + capability digests
+      operationId: createApprovalRequest
+      parameters: [{ name: planId, in: path, required: true, schema: { type: string } }]
+      responses:
+        '201': { description: Created, content: { application/json: { schema: { $ref: '#/components/schemas/Approval' } } } }
+  /v1/approvals/{approvalId}/decision:
+    post:
+      summary: Record approve/reject decision
+      operationId: approvalDecision
+      parameters: [{ name: approvalId, in: path, required: true, schema: { type: string } }]
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Approval' } } } }
+  /v1/jobs:
+    post:
+      summary: Dispatch execution job via transactional outbox (requires valid approval)
+      operationId: createJob
+      parameters: [{ $ref: '#/components/parameters/IdempotencyKey' }]
+      requestBody:
+        required: true
+        content: { application/json: { schema: { $ref: '#/components/schemas/JobCreate' } } }
+      responses:
+        '202': { description: Accepted, content: { application/json: { schema: { $ref: '#/components/schemas/Job' } } } }
+        '403': { $ref: '#/components/responses/Problem' }
+  /v1/jobs/{jobId}:
+    get:
+      summary: Get job state
+      operationId: getJob
+      parameters: [{ name: jobId, in: path, required: true, schema: { type: string } }]
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { $ref: '#/components/schemas/Job' } } } }
+  /v1/jobs/{jobId}/cancel:
+    post:
+      summary: Request cancellation (terminal path verifies sandbox teardown)
+      operationId: cancelJob
+      parameters: [{ name: jobId, in: path, required: true, schema: { type: string } }]
+      responses:
+        '202': { description: Accepted, content: { application/json: { schema: { $ref: '#/components/schemas/Job' } } } }
+  /v1/jobs/{jobId}/events:
+    get:
+      summary: Job events with cursor reconnect (no raw source text/secrets)
+      operationId: getJobEvents
+      parameters:
+        - { name: jobId, in: path, required: true, schema: { type: string } }
+        - { name: cursor, in: query, schema: { type: string } }
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { type: object, additionalProperties: true } } } }
+  /v1/runs/{runId}/receipt:
+    get:
+      summary: Reproducible execution receipt
+      operationId: getReceipt
+      parameters: [{ name: runId, in: path, required: true, schema: { type: string } }]
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { type: object, additionalProperties: true } } } }
+  /v1/audit-events:
+    get:
+      summary: Append-only audit history (cursor paginated)
+      operationId: listAuditEvents
+      parameters:
+        - { name: cursor, in: query, schema: { type: string } }
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 100, default: 25 } }
+      responses:
+        '200': { description: OK, content: { application/json: { schema: { type: object, additionalProperties: true } } } }
+  /v1/data-exports:
+    post:
+      summary: Request tenant data export
+      operationId: createDataExport
+      responses:
+        '202': { description: Accepted }
+  /v1/connectors/{connectorId}:
+    delete:
+      summary: Revoke connector (stops sync; tombstones propagate)
+      operationId: deleteConnector
+      parameters: [{ name: connectorId, in: path, required: true, schema: { type: string } }]
+      responses:
+        '202': { description: Accepted }
+components:
+  securitySchemes:
+    oauth2:
+      type: oauth2
+      flows:
+        authorizationCode:
+          authorizationUrl: https://idp.example.com/oauth2/authorize
+          tokenUrl: https://idp.example.com/oauth2/token
+          scopes: { openid: identity, 'workspace:read': read, 'workspace:write': write }
+  parameters:
+    WorkspaceId: { name: workspaceId, in: path, required: true, schema: { type: string } }
+    IdempotencyKey: { name: Idempotency-Key, in: header, required: true, schema: { type: string, minLength: 8, maxLength: 128 } }
+  responses:
+    Problem:
+      description: problem+json
+      content:
+        application/problem+json:
+          schema: { $ref: '#/components/schemas/Problem' }
+  schemas:
+    Problem:
+      type: object
+      required: [type, title, status, detail, requestId, code]
+      properties:
+        type: { type: string }            # uri identifying the problem kind
+        title: { type: string }
+        status: { type: integer }
+        detail: { type: string }
+        requestId: { type: string }
+        code: { type: string }
+    WorkspaceCreate:
+      type: object
+      required: [name]
+      properties:
+        name: { type: string, minLength: 1, maxLength: 120 }
+        retentionProfile: { type: string, enum: [standard, strict, ephemeral], default: standard }
+    Workspace:
+      type: object
+      properties: { id: { type: string }, name: { type: string }, retentionProfile: { type: string } }
+    QuestionCreate:
+      type: object
+      required: [workspaceId, sourceIds, query]
+      properties:
+        workspaceId: { type: string }
+        sourceIds: { type: array, items: { type: string }, minItems: 1 }
+        query: { type: string, minLength: 3, maxLength: 2000 }
+    Answer:
+      type: object
+      properties:
+        id: { type: string }
+        status: { type: string, enum: [answered, partial, abstain] }
+        claims:
+          type: array
+          items:
+            type: object
+            properties:
+              text: { type: string }
+              status: { type: string, enum: [supported, partially_supported, conflicting, stale, unverified, unsupported] }
+              citations:
+                type: array
+                items:
+                  type: object
+                  properties:
+                    locator: { type: string }
+                    revision: { type: string }
+    Plan:
+      type: object
+      properties:
+        id: { type: string }
+        version: { type: integer }
+        riskLevel: { type: string, enum: [low, medium, high] }
+        status: { type: string }
+        digest: { type: string }
+    Approval:
+      type: object
+      properties:
+        id: { type: string }
+        planId: { type: string }
+        planDigest: { type: string }
+        capabilityDigest: { type: string }
+        policyVersion: { type: string }
+        expiresAt: { type: string, format: date-time }
+    JobCreate:
+      type: object
+      required: [planId, approvalId, idempotencyKey]
+      properties: { planId: { type: string }, approvalId: { type: string }, idempotencyKey: { type: string } }
+    Job:
+      type: object
+      properties:
+        id: { type: string }
+        state: { type: string, enum: [created, queued, planning, awaiting_approval, authorized, preparing_sandbox, executing, validating, review_ready, cancel_requested, cancelled, failed, expired, policy_blocked] }
+    SourceStatus:
+      type: object
+      properties:
+        id: { type: string }
+        permissionState: { type: string, enum: [verified_current, stale, revoked, unknown] }
+        checkedAt: { type: string, format: date-time }
+        revision: { type: string }
